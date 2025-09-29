@@ -111,4 +111,4 @@ Please generate a [Github issue](https://github.com/helpdice/aura-free/issues) i
 
 **Helpdice UI Team**
 
-- https://helpdice.com
+- https://ui.helpdice.com
